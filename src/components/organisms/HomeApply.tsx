@@ -1,7 +1,6 @@
 import { motion, useReducedMotion } from 'framer-motion'
-import { Link } from 'react-router-dom'
 import { WindowPanel } from '@atoms'
-import { COHORT } from '@constants'
+import { APPLY_FORM_URL, RECRUIT_COHORT } from '@constants'
 
 // 홈 하단 지원 CTA 섹션 — 다크 배경 위에 창(window) 패널을 얹고 지원 페이지로 유도한다.
 export function HomeApply() {
@@ -25,17 +24,23 @@ export function HomeApply() {
                 <h2 className="w-full break-keep text-sm-22 text-black sm:text-h1 sm:leading-[53px] sm:tracking-[2px]">
                   멋쟁이 사자처럼 수원대학교에서
                   <br />
-                  <span className="text-primary">{COHORT}기 아기사자를 모집중</span>이에요!
+                  <span className="text-primary">{RECRUIT_COHORT}기 아기사자를 모집 중</span>
+                  이에요!
                 </h2>
-                <p className="w-full text-m-18 text-black">함꼐 해보자는 둥 안내멘트</p>
+                <p className="w-full break-keep text-m-18 text-black">
+                  열정만 있다면 충분해요. 함께 성장할 여러분을 기다립니다!
+                </p>
               </div>
-              {/* 디자인 24px Semibold → 토큰에 없어 가장 가까운 text-sm-22 사용 */}
-              <Link
-                to="/apply"
+              {/* 디자인 24px Semibold → 토큰에 없어 가장 가까운 text-sm-22 사용.
+                  지원서는 외부 구글폼이라 새 탭으로 연다. */}
+              <a
+                href={APPLY_FORM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="flex items-center justify-center overflow-hidden rounded-full bg-secondary-2 px-24 py-12 text-center text-sm-16 whitespace-nowrap text-white transition-opacity hover:opacity-90 sm:px-32 sm:py-16 sm:text-sm-22"
               >
-                {COHORT}기 지원하기
-              </Link>
+                {RECRUIT_COHORT}기 지원하기
+              </a>
             </div>
           </WindowPanel>
         </motion.div>

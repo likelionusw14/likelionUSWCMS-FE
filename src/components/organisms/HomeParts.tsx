@@ -26,8 +26,8 @@ const PARTS = [
     nameKo: '디자인',
     nameEn: 'Design',
     description:
-      'UX 리서치부터 프로토타이핑까지, 실제 서비스에 적용되는 디자인을 경험합니다. 개발자와 협업하는 디자인 프로세스를 배웁니다.',
-    tags: ['Figma', 'UX Research', 'Prototyping', 'Design System'],
+      'Figma를 기초부터 익혀 팀의 기획을 사용자 흐름과 와이어프레임으로 구체화하고, 사용자가 쉽게 이해하고 조작할 수 있는 UI를 설계합니다.',
+    tags: ['Ideation', 'Figma', 'Wireframe', 'Prototyping'],
     accent: 'primary',
     illustration: designIll,
     illBox: 'h-[88px] w-[95px] -rotate-[29deg]',
@@ -37,7 +37,7 @@ const PARTS = [
     nameKo: '프론트엔드',
     nameEn: 'Frontend',
     description:
-      'HTML/CSS 기초부터 React 프레임워크까지 단계적으로 학습합니다. UI/UX를 고려한 아름다운 인터페이스를 구현하는 능력을 기릅니다.',
+      '웹페이지의 구조와 동작을 분석하고, 프론트엔드 기초 개념을 활용해 구현 의도를 AI에 구체적으로 전달합니다. 구현 결과를 원본과 비교하며 UX/UI의 디테일을 개선합니다.',
     tags: ['React', 'TypeScript', 'CSS', 'Responsive Design'],
     accent: 'primary',
     illustration: frontendIll,
