@@ -14,8 +14,9 @@ const CURRICULUM_STEPS = [
   {
     id: 'session-1',
     side: 'right',
-    title: '1학기 트랙별 세션',
-    description: '기획 · 디자인 · 프론프엔드 · 백엔트 파트별 집중 교육을 진행합니다.',
+    title: '1학기 트랙별 교육 및 팀 프로젝트',
+    description:
+      '기획 · 디자인 · 프론트엔드 · 백엔드 파트별 교육과 이어지는 팀 프로젝트를 진행합니다.',
   },
   {
     id: 'ideathon',
